@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="org.pixelexperience.ota"
+    package="id.my.atigaos.ota"
     android:versionCode="1">
 
     <uses-permission android:name="android.permission.ACCESS_CACHE_FILESYSTEM" />
@@ -59,14 +59,14 @@
                 android:value="false" />
             <meta-data
                 android:name="com.android.settings.summary_uri"
-                android:value="content://org.pixelexperience.ota.provider/getText/SecurityPatchLevelSummary" />
+                android:value="content://id.my.atigaos.ota.provider/getText/SecurityPatchLevelSummary" />
             <meta-data
                 android:name="com.android.settings.icon_uri"
-                android:value="content://org.pixelexperience.ota.provider/getIcon/SecurityPatchLevelIcon" />
+                android:value="content://id.my.atigaos.ota.provider/getIcon/SecurityPatchLevelIcon" />
         </activity>
         <provider
-            android:name="org.pixelexperience.ota.provider.SecurityProvider"
-            android:authorities="org.pixelexperience.ota.provider"
+            android:name="id.my.atigaos.ota.provider.SecurityProvider"
+            android:authorities="id.my.atigaos.ota.provider"
             android:enabled="true"
             android:exported="true" />
         <activity
