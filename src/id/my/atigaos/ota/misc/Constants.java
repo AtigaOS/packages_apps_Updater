@@ -35,7 +35,6 @@ public final class Constants {
     static final String PROP_DEVICE = "id.my.atigaos.device";
     static final String PROP_BUILD_VERSION = "id.my.atigaos.version";
     static final String OTA_URL = "https://dl.atigaproject.my.id/ota_v4/%s/%s";
-    static final String OTA_CI_URL = "https://dl.atigaproject.my.id/ota_ci/%s/%s";
     static final String MAINTAINER_URL = "https://dl.atigaproject.my.id/team/%s";
     static final String DOWNLOAD_WEBPAGE_URL = "https://dl.atigaproject.my.id/changelog/%s/%s";
     static final String EXPORT_PATH = "AtigaOS-Updates/";
