@@ -142,6 +142,10 @@ public class UpdatesCheckReceiver extends BroadcastReceiver {
         final File json = Utils.getCachedUpdateList(context);
         final File jsonNew = new File(json.getAbsolutePath() + UUID.randomUUID());
         String url = Utils.getServerURL();
+        if (url == null) {
+            Log.d(TAG, "Update server URL not defined for this build type");
+            return;
+        }
         DownloadClient.DownloadCallback callback = new DownloadClient.DownloadCallback() {
             @Override
             public void onFailure(boolean cancelled) {

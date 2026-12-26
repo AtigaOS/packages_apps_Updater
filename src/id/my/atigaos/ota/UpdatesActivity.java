@@ -358,6 +358,11 @@ public class UpdatesActivity extends UpdatesListActivity {
         final File jsonFileTmp = new File(jsonFile.getAbsolutePath() + UUID.randomUUID());
         String url = Utils.getServerURL();
         Log.d(TAG, "Checking " + url);
+        if (url == null) {
+            Log.d(TAG, "Update server URL not defined for this build type");
+            refreshAnimationStop();
+            return;
+        }
 
         DownloadClient.DownloadCallback callback = new DownloadClient.DownloadCallback() {
             @Override
